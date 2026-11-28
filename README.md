@@ -11,3 +11,75 @@ Braille-rendered terminal world map with live weather, aircraft, earthquakes, an
 ```sh
 x install Terrascope
 ```
+
+## Code insight
+
+Total: **13,807** lines of code across **54** files in the top 5 languages.
+
+| Language | Code | Comments | Blanks | Files |
+|----------|-----:|---------:|-------:|------:|
+| Python | 9,425 | 636 | 1,018 | 47 |
+| Json | 3,684 | 0 | 0 | 1 |
+| Yaml | 313 | 118 | 11 | 1 |
+| Sh | 222 | 15 | 36 | 4 |
+| Ruby | 61 | 0 | 17 | 1 |
+
+## Source
+
+- **Upstream**: <https://github.com/a-shygun/Terrascope>
+- **Homepage**: <https://pypi.org/project/terrascope/>
+- **License**: MIT
+
+## Release
+
+- **Latest**: `v1.0.0` (2026-10-21)
+- **Last commit**: 2026-10-26
+- **Assets in release**: 13
+
+## Popularity
+
+- **Stars**: 453 · **Forks**: 21 · **Open issues**: 11 · **Contributors**: 4
+
+## Totals (cumulative)
+
+- **Releases**: 6 · **Merged PRs**: 10 · **Open PRs**: 5 · **Closed issues**: 6 · **Open issues**: 5 · **Commits**: 30
+
+## Recent activity
+
+| Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 30d | 2026-10-29 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-09-29 | 6 | 10 | 5 | 6 | 5 | 26 |
+| 90d | 2026-08-30 | 6 | 10 | 5 | 6 | 5 | 27 |
+| last180d | 2026-06-01 | 6 | 10 | 5 | 6 | 5 | 27 |
+| 360d | 2025-12-03 | 6 | 10 | 5 | 6 | 5 | 27 |
+| last720d | 2024-12-08 | 6 | 10 | 5 | 6 | 5 | 30 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [terrascope-1.0.0-py3-none-any.whl](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope-1.0.0-py3-none-any.whl) | 179.2 KiB | `other` |
+| [terrascope-1.0.0.tar.gz](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope-1.0.0.tar.gz) | 156.7 KiB | `native/unknown` |
+| [terrascope_1.0.0_linux_arm64.AppImage](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_arm64.AppImage) | 52.0 MiB | `native/linux/arm64` |
+| [terrascope_1.0.0_linux_arm64.deb](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_arm64.deb) | 50.9 MiB | `native/linux/arm64` |
+| [terrascope_1.0.0_linux_arm64.rpm](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_arm64.rpm) | 51.0 MiB | `native/linux/arm64` |
+| [terrascope_1.0.0_linux_arm64.tar.gz](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_arm64.tar.gz) | 51.0 MiB | `native/linux/arm64` |
+| [terrascope_1.0.0_linux_x86_64.AppImage](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_x86_64.AppImage) | 54.6 MiB | `native/linux/x64` |
+| [terrascope_1.0.0_linux_x86_64.deb](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_x86_64.deb) | 53.4 MiB | `native/linux/x64` |
+| [terrascope_1.0.0_linux_x86_64.rpm](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_x86_64.rpm) | 53.6 MiB | `native/linux/x64` |
+| [terrascope_1.0.0_linux_x86_64.tar.gz](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_linux_x86_64.tar.gz) | 53.6 MiB | `native/linux/x64` |
+| [terrascope_1.0.0_macos_arm64.tar.gz](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_macos_arm64.tar.gz) | 24.1 MiB | `native/darwin/arm64` |
+| [terrascope_1.0.0_macos_x86_64.tar.gz](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_1.0.0_macos_x86_64.tar.gz) | 26.8 MiB | `native/darwin/x64` |
+| [terrascope_checksums.txt](https://github.com/a-shygun/Terrascope/releases/download/v1.0.0/terrascope_checksums.txt) | 1.2 KiB | `other` |
+
+## Improve this data
+
+Install metadata for Terrascope lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `Terrascope` is missing, out of date, or installs incorrectly, please open an issue or PR there:
+
+- **Open an issue**: <https://github.com/x-cmd/install/issues/new>
+- **Edit the package entry**: <https://github.com/x-cmd/install/edit/main/Terrascope.yml> (or whichever path the index uses)
+
+The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
+
+_Snapshot: `data/card/261128.yml` · 2026-11-28T03:54:14Z._
