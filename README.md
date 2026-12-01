@@ -14,15 +14,15 @@ x install Terrascope
 
 ## Code insight
 
-Total: **13,807** lines of code across **54** files in the top 5 languages.
+Total: **14,482** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 9,425 | 636 | 1,018 | 47 |
+| Python | 10,096 | 682 | 1,179 | 53 |
 | Json | 3,684 | 0 | 0 | 1 |
 | Yaml | 313 | 118 | 11 | 1 |
 | Sh | 222 | 15 | 36 | 4 |
-| Ruby | 61 | 0 | 17 | 1 |
+| Ruby | 62 | 0 | 17 | 1 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **13,807** lines of code across **54** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.0.0` (2026-10-21)
-- **Last commit**: 2026-10-26
+- **Last commit**: 2026-12-01
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 453 · **Forks**: 22 · **Open issues**: 11 · **Contributors**: 4
+- **Stars**: 454 · **Forks**: 22 · **Open issues**: 11 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 10 · **Open PRs**: 5 · **Closed issues**: 6 · **Open issues**: 5 · **Commits**: 30
+- **Releases**: 6 · **Merged PRs**: 13 · **Open PRs**: 2 · **Closed issues**: 8 · **Open issues**: 3 · **Commits**: 33
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 6 | 10 | 5 | 6 | 5 | 26 |
-| 90d | 2026-09-01 | 6 | 10 | 5 | 6 | 5 | 27 |
-| last180d | 2026-06-03 | 6 | 10 | 5 | 6 | 5 | 27 |
-| 360d | 2025-12-05 | 6 | 10 | 5 | 6 | 5 | 27 |
-| last720d | 2024-12-10 | 6 | 10 | 5 | 6 | 5 | 30 |
+| 30d | 2026-11-01 | 0 | 2 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 6 | 13 | 2 | 8 | 3 | 29 |
+| 90d | 2026-09-02 | 6 | 13 | 2 | 8 | 3 | 30 |
+| last180d | 2026-06-04 | 6 | 13 | 2 | 8 | 3 | 30 |
+| 360d | 2025-12-06 | 6 | 13 | 2 | 8 | 3 | 30 |
+| last720d | 2024-12-11 | 6 | 13 | 2 | 8 | 3 | 33 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for Terrascope lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:31:31Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:01:08Z._
