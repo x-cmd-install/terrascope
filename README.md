@@ -38,7 +38,7 @@ Total: **27,229** lines of code across **105** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 456 · **Forks**: 23 · **Open issues**: 11 · **Contributors**: 6
+- **Stars**: 457 · **Forks**: 23 · **Open issues**: 11 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **27,229** lines of code across **105** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 5 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-05 | 7 | 16 | 2 | 10 | 1 | 37 |
-| 90d | 2026-09-05 | 7 | 16 | 2 | 10 | 1 | 38 |
-| last180d | 2026-06-07 | 7 | 16 | 2 | 10 | 1 | 38 |
-| 360d | 2025-12-09 | 7 | 16 | 2 | 10 | 1 | 38 |
-| last720d | 2024-12-14 | 7 | 16 | 2 | 10 | 1 | 41 |
+| 30d | 2026-11-05 | 1 | 5 | 2 | 0 | 0 | 11 |
+| last60d | 2026-10-06 | 7 | 16 | 2 | 10 | 1 | 37 |
+| 90d | 2026-09-06 | 7 | 16 | 2 | 10 | 1 | 38 |
+| last180d | 2026-06-08 | 7 | 16 | 2 | 10 | 1 | 38 |
+| 360d | 2025-12-10 | 7 | 16 | 2 | 10 | 1 | 38 |
+| last720d | 2024-12-15 | 7 | 16 | 2 | 10 | 1 | 41 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for Terrascope lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:10:46Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:34:55Z._
