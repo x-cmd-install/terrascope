@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 55347100,
       "digest": "sha256:8ad34a78961c43f414fe82fa1841d46d19f4cfd4e7b346268862a558d5e9c453",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-02T06:11:02Z",
       "updated_at": "2026-12-02T06:11:05Z",
       "browser_download_url": "https://github.com/a-shygun/Terrascope/releases/download/v1.1.0/terrascope_1.1.0_linux_x86_64.tar.gz"
