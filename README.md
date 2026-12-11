@@ -48,12 +48,12 @@ Total: **27,229** lines of code across **105** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 2 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-11 | 3 | 11 | 2 | 6 | 1 | 22 |
-| 90d | 2026-09-11 | 7 | 16 | 2 | 10 | 1 | 38 |
-| last180d | 2026-06-13 | 7 | 16 | 2 | 10 | 1 | 38 |
-| 360d | 2025-12-15 | 7 | 16 | 2 | 10 | 1 | 38 |
-| last720d | 2024-12-20 | 7 | 16 | 2 | 10 | 1 | 41 |
+| 30d | 2026-11-11 | 1 | 2 | 2 | 0 | 0 | 11 |
+| last60d | 2026-10-12 | 3 | 10 | 2 | 6 | 1 | 22 |
+| 90d | 2026-09-12 | 7 | 16 | 2 | 10 | 1 | 38 |
+| last180d | 2026-06-14 | 7 | 16 | 2 | 10 | 1 | 38 |
+| 360d | 2025-12-16 | 7 | 16 | 2 | 10 | 1 | 38 |
+| last720d | 2024-12-21 | 7 | 16 | 2 | 10 | 1 | 41 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for Terrascope lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T17:08:31Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:58:21Z._
