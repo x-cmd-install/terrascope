@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 206120,
       "digest": "sha256:a7f06d9ba52c3e133fc7ee3d14e215b035cecdcb26f2d91a9164d1d95f9098df",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-02T06:10:59Z",
       "updated_at": "2026-12-02T06:11:00Z",
       "browser_download_url": "https://github.com/a-shygun/Terrascope/releases/download/v1.1.0/terrascope-1.1.0.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 56388088,
       "digest": "sha256:ef3fcf241c1db929d62790539e5f827afc1868f8f6fa150dc55d45ce7df67937",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-02T06:11:00Z",
       "updated_at": "2026-12-02T06:11:02Z",
       "browser_download_url": "https://github.com/a-shygun/Terrascope/releases/download/v1.1.0/terrascope_1.1.0_linux_x86_64.AppImage"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 55347100,
       "digest": "sha256:8ad34a78961c43f414fe82fa1841d46d19f4cfd4e7b346268862a558d5e9c453",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-12-02T06:11:02Z",
       "updated_at": "2026-12-02T06:11:05Z",
       "browser_download_url": "https://github.com/a-shygun/Terrascope/releases/download/v1.1.0/terrascope_1.1.0_linux_x86_64.tar.gz"
